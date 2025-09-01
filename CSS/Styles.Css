@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
+a{
+  text-decoration: none;
+}
+
+li{
+  list-style: none;
+}
+
+:root {
+  --color-1: #14213d;
+  --color-2: #6c757d;
+  --color-3: #fca311;
+  --color-4: #ffd188;
+  --color-5: #4c689e;
+}
+
+body {
+  background-color: #14213d;
+  height: 100vh;
+  overflow-x: hidden; 
+}
+
+.main-container {
+  max-inline-size: 70%;
+  margin-inline: auto;
+  color: #ffd188;
+
+}
+
+nav {
+    display: flex;
+    color: #ffd188;
+    justify-content: space-between;
+    padding: 1em 1em;  
+    position: sticky;
+    width:100%;
+    top:0;
+    background-color: #14213d;
+    border-bottom: 1px solid var(--color-3);
+    
+    img{
+      width:3.5em;
+    }
+
+ 
+
+    .logo-section{
+      display: flex;
+      align-items: center;
+      gap: .5em;
+    }
+}
+
+.nav-section-large {
+  display: flex;
+  align-items: center;
+  gap: 1.5em;
+
+     a {
+      color: #ffd188;
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+}
+
+.nav-section-phone {
+  display: none;
+}
+
+.show-on-mobile {
+  display: none;
+}
+
+/* HEADER SECTON */
+
+header {
+  background-image: url(/Images/Main/roonz-nl-svhi9yym29o-unsplash.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 1em;
+  margin-block: 3em;
+  border: 1px solid var(--color-5);
+  h1 {
+    font-size: 2.5rem;
+  };
+
+  p{
+    font-size: 1.2;
+  }
+
+}
+
+.intro-section{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* margin: 0 2em ; */
+  color:#fca311;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  padding: 5em 3em;
+  
+
+  .intro-h2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2em;
+  }
+  .img-1 {
+    width:50%;
+    
+  }
+}
+
+.main-articles {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 2em;
+  margin-block-end: 3em;
+  img{
+    width: 35%;
+  }
+
+  h3{
+    font-size: 1.8rem;
+  }
+  
+}
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap:.5em;
+  padding: .7em;
+  color: var(--color-4);
+  border: 1px solid var(--color-4);
+  border-radius: 1em;
+}
+
+.main-section-heading, .main-section-image{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-second, .main-third {
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 3em;
+  border: 1px solid var(--color-5);
+  border-radius: 1em;
+  /* padding: 1em; */
+  
+  padding: 2em .7em;
+  margin-block-end: 3em;
+  
+}
+
+.main-second-image{
+  background-image: url(/Images/Main/philipp-katzenberger-iIJrUoeRoCQ-unsplash.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.main-third-image {
+  background-image: url(/Images/Main/growth-image2\ -\ Edited\ -\ Edited.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
