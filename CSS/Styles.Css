@@ -27,7 +27,7 @@ li{
 
 body {
   background-color: #14213d;
-  height: 100vh;
+  /* height: 100vh; */
   overflow-x: hidden; 
 }
 
@@ -47,7 +47,7 @@ nav {
     width:100%;
     top:0;
     background-color: #14213d;
-    border-bottom: 1px solid var(--color-3);
+    border-bottom: 1px solid var(--color-4);
     
     img{
       width:3.5em;
@@ -76,6 +76,24 @@ nav {
 
 .nav-section-phone {
   display: none;
+  flex-direction: column;
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 60%;
+  height: 100vh;
+  background-color: #4c689e;
+  font-size: 2em;
+  padding-left: 1em;
+  padding-top: 1em;
+  ul{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    a {
+          color: #ffd188;
+    }
+  }
 }
 
 .show-on-mobile {
@@ -168,21 +186,88 @@ header {
   border-radius: 1em;
   /* padding: 1em; */
   
-  padding: 2em .7em;
+  padding: 2em 2em;
   margin-block-end: 3em;
   
 }
 
-.main-second-image{
+/* .main-second-image{
   background-image: url(/Images/Main/philipp-katzenberger-iIJrUoeRoCQ-unsplash.jpg);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
-}
+} */
 
-.main-third-image {
+/* .main-third-image {
   background-image: url(/Images/Main/growth-image2\ -\ Edited\ -\ Edited.jpg);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
+} */
+
+
+footer {
+  background-color: #4c689e;
 }
+
+footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  padding: .3em;
+}
+
+footer ul li img {
+  width: 2em;
+}
+
+@media(width < 1280px) {
+  .intro-section {
+    grid-template-columns: 1fr;
+  }
+
+  .main-articles {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(1fr);
+  }
+
+  .main-container {
+  max-inline-size: 90%;}
+
+  .main-second, .main-third{
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+  }
+}
+
+@media(width < 900px) {
+  .intro-section {
+    grid-template-columns: 1fr;
+  }
+
+  .main-articles {
+    grid-template-columns: 1fr ;
+    grid-template-rows: repeat(1fr);
+  }
+
+  .main-container {
+  max-inline-size: 90%;}
+
+  .main-second, .main-third{
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  /* .nav-section-phone {
+  display: flex;
+} */
+
+.show-on-mobile {
+  display: flex;
+}
+
+.hide-on-mobile {
+  display: none;
+}
+}
+

@@ -1,0 +1,8 @@
+Fonts - Header - Kode Mono
+Main Font - Urbanis
+
+
+Lock image - https://www.svgrepo.com/svg/438665/lock-round
+hacker image - https://www.svgrepo.com/svg/483652/hacker
+
+Flex tricks - https://www.youtube.com/watch?v=vQAvjof1oe4
